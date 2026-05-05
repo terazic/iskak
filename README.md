@@ -1,0 +1,2 @@
+# iskak
+sosmed
